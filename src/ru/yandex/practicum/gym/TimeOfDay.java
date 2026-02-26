@@ -2,7 +2,7 @@ package ru.yandex.practicum.gym;
 
 import java.util.Objects;
 
-public class TimeOfDay implements Comparable<TimeOfDay> {
+public class TimeOfDay implements Comparable<TimeOfDay>, ru.yandex.practicum.gym.Printable {
 
     //часы (от 0 до 23)
     private int hours;
@@ -39,5 +39,10 @@ public class TimeOfDay implements Comparable<TimeOfDay> {
 
     public int getMinutes() {
         return minutes;
+    }
+
+    @Override
+    public void print() {
+        System.out.print((getHours() == 0 ? "00" : getHours()) + ":" + (getMinutes() == 0 ? "00" : getMinutes()));
     }
 }

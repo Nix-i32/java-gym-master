@@ -25,4 +25,5 @@ public class Group {
     public int getDuration() {
         return duration;
     }
+
 }
