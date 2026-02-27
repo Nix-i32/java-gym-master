@@ -1,6 +1,4 @@
-package ru.yandex.practicum.gym;
-
-public class TrainingSession implements ru.yandex.practicum.gym.Printable {
+public class TrainingSession {
 
     //группа
     private Group group;
@@ -32,12 +30,5 @@ public class TrainingSession implements ru.yandex.practicum.gym.Printable {
 
     public TimeOfDay getTimeOfDay() {
         return timeOfDay;
-    }
-
-    @Override
-    public void print() {
-        System.out.print("--" + this.group.getTitle() + " <");
-        this.coach.print();
-        System.out.print(">");
     }
 }
