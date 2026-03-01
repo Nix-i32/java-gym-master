@@ -20,8 +20,6 @@ public class Coach implements ru.yandex.practicum.gym.Printable, Comparable<Coac
         this.surname = surname;
         this.name = name;
         this.middleName = middleName;
-        this.totalTraining = 0;
-        this.trainingPerWeak = 0;
     }
 
     @Override

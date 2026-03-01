@@ -213,7 +213,7 @@ public class TimetableTest {
     }
 
     @Test
-    void testCoachTrainersReset() {
+    void testCoachTrainersResetPerWeak() {
         Timetable timetable = new Timetable();
 
         Coach coachVolkov = new Coach("Волков", "Дмитрий", "Алексеевич");

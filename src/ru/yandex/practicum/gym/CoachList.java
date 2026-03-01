@@ -4,7 +4,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 public class CoachList implements Printable {
-    private Set<Coach> coachList;
+    private final Set<Coach> coachList;
 
     public CoachList() {
         coachList = new TreeSet<>();
