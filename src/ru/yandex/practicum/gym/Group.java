@@ -1,3 +1,5 @@
+package ru.yandex.practicum.gym;
+
 public class Group {
     //название группы
     private String title;
@@ -23,4 +25,5 @@ public class Group {
     public int getDuration() {
         return duration;
     }
+
 }
